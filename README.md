@@ -1,6 +1,4 @@
-$${\color{#7e2568}LOVE \space \color{#661a53}FINDS \space \color{#561846}ITS \space \color{#3e1133}WAY \space \color{#330f2a}TO \space \color{#2b0c23}THE \space \color{#1e0818}GIRL }$$
-
-<p align="center"><img width="296" height="354" alt="0joaqysf3iaf1" src="https://github.com/user-attachments/assets/8661fa95-edc8-448f-8bcb-01a143a09ab8" />
+https://endlessslumbr.straw.page
 
 $$ \color{#561b53}{\text{DNI}} $$
 
