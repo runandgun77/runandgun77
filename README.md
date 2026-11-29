@@ -2,7 +2,6 @@ $${\color{#7e2568}LOVE \space \color{#661a53}FINDS \space \color{#561846}ITS \sp
 
 <p align="center"><img width="296" height="354" alt="0joaqysf3iaf1" src="https://github.com/user-attachments/assets/8661fa95-edc8-448f-8bcb-01a143a09ab8" />
 
-$${\color{#7e2568}she / \color{#661a53}He / 
 $$ \color{#561b53}{\text{DNI}} $$
 
 $${\color{#330f2a}Radqueers , \space \color{#561846}Proshippers , \space \color{#330f2a}Comshippers , }$$
